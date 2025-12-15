@@ -1,0 +1,23 @@
+{
+  "name": "openapi",
+  "version": "0.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "pnpm typegen && tsc",
+    "typegen": "openapi-typescript schema.json -o src/index.ts"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.9",
+    "@nestjs/core": "^11.1.9",
+    "@nestjs/jwt": "^11.0.2",
+    "@nestjs/passport": "^11.0.5",
+    "@nestjs/platform-express": "^11.1.9",
+    "@nestjs/swagger": "^11.2.3",
+    "openapi-typescript": "^6.7.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
